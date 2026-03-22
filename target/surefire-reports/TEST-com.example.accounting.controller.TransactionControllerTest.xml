@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="com.example.accounting.controller.TransactionControllerTest" time="4.208" tests="10" errors="0" skipped="0" failures="4">
+  <properties>
+    <property name="sun.desktop" value="windows"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="file.encoding.pkg" value="sun.io"/>
+    <property name="java.specification.version" value="1.8"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="GBK"/>
+    <property name="java.class.path" value="E:\deepseekApi\tikaitest01\target\test-classes;E:\deepseekApi\tikaitest01\target\classes;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-starter-web\2.7.14\spring-boot-starter-web-2.7.14.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-starter\2.7.14\spring-boot-starter-2.7.14.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot\2.7.14\spring-boot-2.7.14.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-autoconfigure\2.7.14\spring-boot-autoconfigure-2.7.14.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-starter-logging\2.7.14\spring-boot-starter-logging-2.7.14.jar;D:\maven\ylmaven\repository\ch\qos\logback\logback-classic\1.2.12\logback-classic-1.2.12.jar;D:\maven\ylmaven\repository\ch\qos\logback\logback-core\1.2.12\logback-core-1.2.12.jar;D:\maven\ylmaven\repository\org\apache\logging\log4j\log4j-to-slf4j\2.17.2\log4j-to-slf4j-2.17.2.jar;D:\maven\ylmaven\repository\org\apache\logging\log4j\log4j-api\2.17.2\log4j-api-2.17.2.jar;D:\maven\ylmaven\repository\org\slf4j\jul-to-slf4j\1.7.36\jul-to-slf4j-1.7.36.jar;D:\maven\ylmaven\repository\jakarta\annotation\jakarta.annotation-api\1.3.5\jakarta.annotation-api-1.3.5.jar;D:\maven\ylmaven\repository\org\yaml\snakeyaml\1.30\snakeyaml-1.30.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-starter-json\2.7.14\spring-boot-starter-json-2.7.14.jar;D:\maven\ylmaven\repository\com\fasterxml\jackson\core\jackson-databind\2.13.5\jackson-databind-2.13.5.jar;D:\maven\ylmaven\repository\com\fasterxml\jackson\core\jackson-annotations\2.13.5\jackson-annotations-2.13.5.jar;D:\maven\ylmaven\repository\com\fasterxml\jackson\core\jackson-core\2.13.5\jackson-core-2.13.5.jar;D:\maven\ylmaven\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.13.5\jackson-datatype-jdk8-2.13.5.jar;D:\maven\ylmaven\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.13.5\jackson-datatype-jsr310-2.13.5.jar;D:\maven\ylmaven\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.13.5\jackson-module-parameter-names-2.13.5.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-starter-tomcat\2.7.14\spring-boot-starter-tomcat-2.7.14.jar;D:\maven\ylmaven\repository\org\apache\tomcat\embed\tomcat-embed-core\9.0.78\tomcat-embed-core-9.0.78.jar;D:\maven\ylmaven\repository\org\apache\tomcat\embed\tomcat-embed-websocket\9.0.78\tomcat-embed-websocket-9.0.78.jar;D:\maven\ylmaven\repository\org\springframework\spring-web\5.3.29\spring-web-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\spring-beans\5.3.29\spring-beans-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\spring-webmvc\5.3.29\spring-webmvc-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\spring-aop\5.3.29\spring-aop-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\spring-context\5.3.29\spring-context-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\spring-expression\5.3.29\spring-expression-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-starter-validation\2.7.14\spring-boot-starter-validation-2.7.14.jar;D:\maven\ylmaven\repository\org\apache\tomcat\embed\tomcat-embed-el\9.0.78\tomcat-embed-el-9.0.78.jar;D:\maven\ylmaven\repository\org\hibernate\validator\hibernate-validator\6.2.5.Final\hibernate-validator-6.2.5.Final.jar;D:\maven\ylmaven\repository\jakarta\validation\jakarta.validation-api\2.0.2\jakarta.validation-api-2.0.2.jar;D:\maven\ylmaven\repository\org\jboss\logging\jboss-logging\3.4.3.Final\jboss-logging-3.4.3.Final.jar;D:\maven\ylmaven\repository\com\fasterxml\classmate\1.5.1\classmate-1.5.1.jar;D:\maven\ylmaven\repository\org\apache\commons\commons-csv\1.10.0\commons-csv-1.10.0.jar;D:\maven\ylmaven\repository\org\projectlombok\lombok\1.18.28\lombok-1.18.28.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-starter-test\2.7.14\spring-boot-starter-test-2.7.14.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-test\2.7.14\spring-boot-test-2.7.14.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-test-autoconfigure\2.7.14\spring-boot-test-autoconfigure-2.7.14.jar;D:\maven\ylmaven\repository\com\jayway\jsonpath\json-path\2.7.0\json-path-2.7.0.jar;D:\maven\ylmaven\repository\net\minidev\json-smart\2.4.11\json-smart-2.4.11.jar;D:\maven\ylmaven\repository\net\minidev\accessors-smart\2.4.11\accessors-smart-2.4.11.jar;D:\maven\ylmaven\repository\org\ow2\asm\asm\9.3\asm-9.3.jar;D:\maven\ylmaven\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;D:\maven\ylmaven\repository\jakarta\xml\bind\jakarta.xml.bind-api\2.3.3\jakarta.xml.bind-api-2.3.3.jar;D:\maven\ylmaven\repository\jakarta\activation\jakarta.activation-api\1.2.2\jakarta.activation-api-1.2.2.jar;D:\maven\ylmaven\repository\org\assertj\assertj-core\3.22.0\assertj-core-3.22.0.jar;D:\maven\ylmaven\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;D:\maven\ylmaven\repository\org\junit\jupiter\junit-jupiter\5.8.2\junit-jupiter-5.8.2.jar;D:\maven\ylmaven\repository\org\junit\jupiter\junit-jupiter-api\5.8.2\junit-jupiter-api-5.8.2.jar;D:\maven\ylmaven\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;D:\maven\ylmaven\repository\org\junit\platform\junit-platform-commons\1.8.2\junit-platform-commons-1.8.2.jar;D:\maven\ylmaven\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;D:\maven\ylmaven\repository\org\junit\jupiter\junit-jupiter-params\5.8.2\junit-jupiter-params-5.8.2.jar;D:\maven\ylmaven\repository\org\junit\jupiter\junit-jupiter-engine\5.8.2\junit-jupiter-engine-5.8.2.jar;D:\maven\ylmaven\repository\org\junit\platform\junit-platform-engine\1.8.2\junit-platform-engine-1.8.2.jar;D:\maven\ylmaven\repository\org\mockito\mockito-core\4.5.1\mockito-core-4.5.1.jar;D:\maven\ylmaven\repository\net\bytebuddy\byte-buddy\1.12.23\byte-buddy-1.12.23.jar;D:\maven\ylmaven\repository\net\bytebuddy\byte-buddy-agent\1.12.23\byte-buddy-agent-1.12.23.jar;D:\maven\ylmaven\repository\org\objenesis\objenesis\3.2\objenesis-3.2.jar;D:\maven\ylmaven\repository\org\mockito\mockito-junit-jupiter\4.5.1\mockito-junit-jupiter-4.5.1.jar;D:\maven\ylmaven\repository\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;D:\maven\ylmaven\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;D:\maven\ylmaven\repository\org\springframework\spring-core\5.3.29\spring-core-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\spring-jcl\5.3.29\spring-jcl-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\spring-test\5.3.29\spring-test-5.3.29.jar;D:\maven\ylmaven\repository\org\xmlunit\xmlunit-core\2.9.1\xmlunit-core-2.9.1.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="http://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Shanghai"/>
+    <property name="java.vm.specification.version" value="1.8"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="user.country" value="CN"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="D:\Java\jdk1.8.0_191\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\tk\AppData\Local\Temp\surefire4271461833054632127\surefirebooter2115468211258950030.jar C:\Users\tk\AppData\Local\Temp\surefire4271461833054632127 2026-03-22T19-06-49_227-jvmRun1 surefire1639323371218954109tmp surefire_01401393330425898298tmp"/>
+    <property name="test" value="TransactionControllerTest"/>
+    <property name="surefire.test.class.path" value="E:\deepseekApi\tikaitest01\target\test-classes;E:\deepseekApi\tikaitest01\target\classes;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-starter-web\2.7.14\spring-boot-starter-web-2.7.14.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-starter\2.7.14\spring-boot-starter-2.7.14.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot\2.7.14\spring-boot-2.7.14.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-autoconfigure\2.7.14\spring-boot-autoconfigure-2.7.14.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-starter-logging\2.7.14\spring-boot-starter-logging-2.7.14.jar;D:\maven\ylmaven\repository\ch\qos\logback\logback-classic\1.2.12\logback-classic-1.2.12.jar;D:\maven\ylmaven\repository\ch\qos\logback\logback-core\1.2.12\logback-core-1.2.12.jar;D:\maven\ylmaven\repository\org\apache\logging\log4j\log4j-to-slf4j\2.17.2\log4j-to-slf4j-2.17.2.jar;D:\maven\ylmaven\repository\org\apache\logging\log4j\log4j-api\2.17.2\log4j-api-2.17.2.jar;D:\maven\ylmaven\repository\org\slf4j\jul-to-slf4j\1.7.36\jul-to-slf4j-1.7.36.jar;D:\maven\ylmaven\repository\jakarta\annotation\jakarta.annotation-api\1.3.5\jakarta.annotation-api-1.3.5.jar;D:\maven\ylmaven\repository\org\yaml\snakeyaml\1.30\snakeyaml-1.30.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-starter-json\2.7.14\spring-boot-starter-json-2.7.14.jar;D:\maven\ylmaven\repository\com\fasterxml\jackson\core\jackson-databind\2.13.5\jackson-databind-2.13.5.jar;D:\maven\ylmaven\repository\com\fasterxml\jackson\core\jackson-annotations\2.13.5\jackson-annotations-2.13.5.jar;D:\maven\ylmaven\repository\com\fasterxml\jackson\core\jackson-core\2.13.5\jackson-core-2.13.5.jar;D:\maven\ylmaven\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.13.5\jackson-datatype-jdk8-2.13.5.jar;D:\maven\ylmaven\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.13.5\jackson-datatype-jsr310-2.13.5.jar;D:\maven\ylmaven\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.13.5\jackson-module-parameter-names-2.13.5.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-starter-tomcat\2.7.14\spring-boot-starter-tomcat-2.7.14.jar;D:\maven\ylmaven\repository\org\apache\tomcat\embed\tomcat-embed-core\9.0.78\tomcat-embed-core-9.0.78.jar;D:\maven\ylmaven\repository\org\apache\tomcat\embed\tomcat-embed-websocket\9.0.78\tomcat-embed-websocket-9.0.78.jar;D:\maven\ylmaven\repository\org\springframework\spring-web\5.3.29\spring-web-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\spring-beans\5.3.29\spring-beans-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\spring-webmvc\5.3.29\spring-webmvc-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\spring-aop\5.3.29\spring-aop-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\spring-context\5.3.29\spring-context-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\spring-expression\5.3.29\spring-expression-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-starter-validation\2.7.14\spring-boot-starter-validation-2.7.14.jar;D:\maven\ylmaven\repository\org\apache\tomcat\embed\tomcat-embed-el\9.0.78\tomcat-embed-el-9.0.78.jar;D:\maven\ylmaven\repository\org\hibernate\validator\hibernate-validator\6.2.5.Final\hibernate-validator-6.2.5.Final.jar;D:\maven\ylmaven\repository\jakarta\validation\jakarta.validation-api\2.0.2\jakarta.validation-api-2.0.2.jar;D:\maven\ylmaven\repository\org\jboss\logging\jboss-logging\3.4.3.Final\jboss-logging-3.4.3.Final.jar;D:\maven\ylmaven\repository\com\fasterxml\classmate\1.5.1\classmate-1.5.1.jar;D:\maven\ylmaven\repository\org\apache\commons\commons-csv\1.10.0\commons-csv-1.10.0.jar;D:\maven\ylmaven\repository\org\projectlombok\lombok\1.18.28\lombok-1.18.28.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-starter-test\2.7.14\spring-boot-starter-test-2.7.14.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-test\2.7.14\spring-boot-test-2.7.14.jar;D:\maven\ylmaven\repository\org\springframework\boot\spring-boot-test-autoconfigure\2.7.14\spring-boot-test-autoconfigure-2.7.14.jar;D:\maven\ylmaven\repository\com\jayway\jsonpath\json-path\2.7.0\json-path-2.7.0.jar;D:\maven\ylmaven\repository\net\minidev\json-smart\2.4.11\json-smart-2.4.11.jar;D:\maven\ylmaven\repository\net\minidev\accessors-smart\2.4.11\accessors-smart-2.4.11.jar;D:\maven\ylmaven\repository\org\ow2\asm\asm\9.3\asm-9.3.jar;D:\maven\ylmaven\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;D:\maven\ylmaven\repository\jakarta\xml\bind\jakarta.xml.bind-api\2.3.3\jakarta.xml.bind-api-2.3.3.jar;D:\maven\ylmaven\repository\jakarta\activation\jakarta.activation-api\1.2.2\jakarta.activation-api-1.2.2.jar;D:\maven\ylmaven\repository\org\assertj\assertj-core\3.22.0\assertj-core-3.22.0.jar;D:\maven\ylmaven\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;D:\maven\ylmaven\repository\org\junit\jupiter\junit-jupiter\5.8.2\junit-jupiter-5.8.2.jar;D:\maven\ylmaven\repository\org\junit\jupiter\junit-jupiter-api\5.8.2\junit-jupiter-api-5.8.2.jar;D:\maven\ylmaven\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;D:\maven\ylmaven\repository\org\junit\platform\junit-platform-commons\1.8.2\junit-platform-commons-1.8.2.jar;D:\maven\ylmaven\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;D:\maven\ylmaven\repository\org\junit\jupiter\junit-jupiter-params\5.8.2\junit-jupiter-params-5.8.2.jar;D:\maven\ylmaven\repository\org\junit\jupiter\junit-jupiter-engine\5.8.2\junit-jupiter-engine-5.8.2.jar;D:\maven\ylmaven\repository\org\junit\platform\junit-platform-engine\1.8.2\junit-platform-engine-1.8.2.jar;D:\maven\ylmaven\repository\org\mockito\mockito-core\4.5.1\mockito-core-4.5.1.jar;D:\maven\ylmaven\repository\net\bytebuddy\byte-buddy\1.12.23\byte-buddy-1.12.23.jar;D:\maven\ylmaven\repository\net\bytebuddy\byte-buddy-agent\1.12.23\byte-buddy-agent-1.12.23.jar;D:\maven\ylmaven\repository\org\objenesis\objenesis\3.2\objenesis-3.2.jar;D:\maven\ylmaven\repository\org\mockito\mockito-junit-jupiter\4.5.1\mockito-junit-jupiter-4.5.1.jar;D:\maven\ylmaven\repository\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;D:\maven\ylmaven\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;D:\maven\ylmaven\repository\org\springframework\spring-core\5.3.29\spring-core-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\spring-jcl\5.3.29\spring-jcl-5.3.29.jar;D:\maven\ylmaven\repository\org\springframework\spring-test\5.3.29\spring-test-5.3.29.jar;D:\maven\ylmaven\repository\org\xmlunit\xmlunit-core\2.9.1\xmlunit-core-2.9.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\tk"/>
+    <property name="user.language" value="zh"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.home" value="D:\Java\jdk1.8.0_191\jre"/>
+    <property name="basedir" value="E:\deepseekApi\tikaitest01"/>
+    <property name="file.separator" value="\"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="C:\Users\tk\AppData\Local\Temp\surefire4271461833054632127\surefirebooter2115468211258950030.jar"/>
+    <property name="sun.boot.class.path" value="D:\Java\jdk1.8.0_191\jre\lib\resources.jar;D:\Java\jdk1.8.0_191\jre\lib\rt.jar;D:\Java\jdk1.8.0_191\jre\lib\sunrsasign.jar;D:\Java\jdk1.8.0_191\jre\lib\jsse.jar;D:\Java\jdk1.8.0_191\jre\lib\jce.jar;D:\Java\jdk1.8.0_191\jre\lib\charsets.jar;D:\Java\jdk1.8.0_191\jre\lib\jfr.jar;D:\Java\jdk1.8.0_191\jre\classes"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="1.8.0_191-b12"/>
+    <property name="user.name" value="tk"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.endorsed.dirs" value="D:\Java\jdk1.8.0_191\jre\lib\endorsed"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="GBK"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="D:\maven\ylmaven\repository"/>
+    <property name="java.vendor.url.bug" value="http://bugreport.sun.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\tk\AppData\Local\Temp\"/>
+    <property name="java.version" value="1.8.0_191"/>
+    <property name="user.dir" value="E:\deepseekApi\tikaitest01"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.library.path" value="D:\Java\jdk1.8.0_191\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;D:\Java\jdk1.8.0_191\bin;C:\Users\tk\.trae-cn\tools\maven\latest\bin;C:\Users\tk\.trae-cn\tools\gradle\latest\bin;c:\Users\tk\.trae-cn\tools\trae-gopls\current;c:\Users\tk\.trae-cn\sdks\workspaces\fc8ac224\versions\node\current;c:\Users\tk\.trae-cn\sdks\versions\node\current;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;D:\database\bin;C:\ProgramData\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;D:\Java\jdk1.8.0_191\bin;D:\Java\jdk1.8.0_191\jre\bin;D:\Program Files\apache\maven\bin;%CATALINA_HOME\bin;%CATALINA_HOME\lib;C:\Program Files\TortoiseSVN\bin;D:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\tk\AppData\Local\Microsoft\WindowsApps;C:\adb;C:\Program Files (x86)\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;D:\Program Files\MySQL\MySQL Server 8.0\bin;E:\Program Files\Ollama;D:\Program Files\nodejs\;C:\Users\tk\AppData\Local\Microsoft\WindowsApps;&quot;D:\Java\jdk1.8.0_191\bin;D:\Java\jdk1.8.0_191\jre\bin&quot;;D:\Program Files\apache\maven\bin;;C:\WINDOWS\System32\Wbem;C:\Users\tk\AppData\Local\Programs\Ollama;C:\Users\tk\AppData\Roaming\npm;C:\Program Files\Elastic\Beats\8.12.0;c:\Users\tk\.trae-cn\extensions\vscjava.vscode-java-debug-0.58.5-universal\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="25.191-b12"/>
+    <property name="java.ext.dirs" value="D:\Java\jdk1.8.0_191\jre\lib\ext;C:\WINDOWS\Sun\Java\lib\ext"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="52.0"/>
+  </properties>
+  <testcase name="addTransaction_ValidationFail_AmountNull" classname="com.example.accounting.controller.TransactionControllerTest" time="0.418">
+    <failure message="Status expected:&lt;400&gt; but was:&lt;200&gt;" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<400> but was:<200>
+	at com.example.accounting.controller.TransactionControllerTest.addTransaction_ValidationFail_AmountNull(TransactionControllerTest.java:101)
+]]></failure>
+    <system-out><![CDATA[19:06:52.177 [main] DEBUG org.springframework.test.context.BootstrapUtils - Instantiating CacheAwareContextLoaderDelegate from class [org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate]
+19:06:52.191 [main] DEBUG org.springframework.test.context.BootstrapUtils - Instantiating BootstrapContext using constructor [public org.springframework.test.context.support.DefaultBootstrapContext(java.lang.Class,org.springframework.test.context.CacheAwareContextLoaderDelegate)]
+19:06:52.246 [main] DEBUG org.springframework.test.context.BootstrapUtils - Instantiating TestContextBootstrapper for test class [com.example.accounting.controller.TransactionControllerTest] from class [org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTestContextBootstrapper]
+19:06:52.262 [main] INFO org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTestContextBootstrapper - Neither @ContextConfiguration nor @ContextHierarchy found for test class [com.example.accounting.controller.TransactionControllerTest], using SpringBootContextLoader
+19:06:52.269 [main] DEBUG org.springframework.test.context.support.AbstractContextLoader - Did not detect default resource location for test class [com.example.accounting.controller.TransactionControllerTest]: class path resource [com/example/accounting/controller/TransactionControllerTest-context.xml] does not exist
+19:06:52.270 [main] DEBUG org.springframework.test.context.support.AbstractContextLoader - Did not detect default resource location for test class [com.example.accounting.controller.TransactionControllerTest]: class path resource [com/example/accounting/controller/TransactionControllerTestContext.groovy] does not exist
+19:06:52.270 [main] INFO org.springframework.test.context.support.AbstractContextLoader - Could not detect default resource locations for test class [com.example.accounting.controller.TransactionControllerTest]: no resource found for suffixes {-context.xml, Context.groovy}.
+19:06:52.272 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.accounting.controller.TransactionControllerTest]: TransactionControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:06:52.431 [main] DEBUG org.springframework.test.context.support.ActiveProfilesUtils - Could not find an 'annotation declaring class' for annotation type [org.springframework.test.context.ActiveProfiles] and class [com.example.accounting.controller.TransactionControllerTest]
+19:06:52.523 [main] DEBUG org.springframework.context.annotation.ClassPathScanningCandidateComponentProvider - Identified candidate component class: file [E:\deepseekApi\tikaitest01\target\classes\com\example\accounting\AccountingApplication.class]
+19:06:52.525 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.accounting.AccountingApplication for test class com.example.accounting.controller.TransactionControllerTest
+19:06:52.528 [main] DEBUG org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTestContextBootstrapper - @TestExecutionListeners is not present for class [com.example.accounting.controller.TransactionControllerTest]: using defaults.
+19:06:52.528 [main] INFO org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTestContextBootstrapper - Loaded default TestExecutionListener class names from location [META-INF/spring.factories]: [org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener, org.springframework.boot.test.mock.mockito.ResetMocksTestExecutionListener, org.springframework.boot.test.autoconfigure.restdocs.RestDocsTestExecutionListener, org.springframework.boot.test.autoconfigure.web.client.MockRestServiceServerResetTestExecutionListener, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcPrintOnlyOnFailureTestExecutionListener, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverTestExecutionListener, org.springframework.boot.test.autoconfigure.webservices.client.MockWebServiceServerTestExecutionListener, org.springframework.test.context.web.ServletTestExecutionListener, org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener, org.springframework.test.context.event.ApplicationEventsTestExecutionListener, org.springframework.test.context.support.DependencyInjectionTestExecutionListener, org.springframework.test.context.support.DirtiesContextTestExecutionListener, org.springframework.test.context.transaction.TransactionalTestExecutionListener, org.springframework.test.context.jdbc.SqlScriptsTestExecutionListener, org.springframework.test.context.event.EventPublishingTestExecutionListener]
+19:06:52.541 [main] DEBUG org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTestContextBootstrapper - Skipping candidate TestExecutionListener [org.springframework.test.context.transaction.TransactionalTestExecutionListener] due to a missing dependency. Specify custom listener classes or make the default listener classes and their required dependencies available. Offending class: [org/springframework/transaction/interceptor/TransactionAttributeSource]
+19:06:52.541 [main] DEBUG org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTestContextBootstrapper - Skipping candidate TestExecutionListener [org.springframework.test.context.jdbc.SqlScriptsTestExecutionListener] due to a missing dependency. Specify custom listener classes or make the default listener classes and their required dependencies available. Offending class: [org/springframework/transaction/interceptor/TransactionAttribute]
+19:06:52.541 [main] INFO org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTestContextBootstrapper - Using TestExecutionListeners: [org.springframework.test.context.web.ServletTestExecutionListener@7c711375, org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener@57cf54e1, org.springframework.test.context.event.ApplicationEventsTestExecutionListener@5b03b9fe, org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener@37d4349f, org.springframework.boot.test.autoconfigure.SpringBootDependencyInjectionTestExecutionListener@434a63ab, org.springframework.test.context.support.DirtiesContextTestExecutionListener@6e0f5f7f, org.springframework.test.context.event.EventPublishingTestExecutionListener@2805d709, org.springframework.boot.test.mock.mockito.ResetMocksTestExecutionListener@3ee37e5a, org.springframework.boot.test.autoconfigure.restdocs.RestDocsTestExecutionListener@2ea41516, org.springframework.boot.test.autoconfigure.web.client.MockRestServiceServerResetTestExecutionListener@3a44431a, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcPrintOnlyOnFailureTestExecutionListener@3c7f66c4, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverTestExecutionListener@194bcebf, org.springframework.boot.test.autoconfigure.webservices.client.MockWebServiceServerTestExecutionListener@17497425]
+19:06:52.545 [main] DEBUG org.springframework.test.context.support.AbstractDirtiesContextTestExecutionListener - Before test class: context [DefaultTestContext@7bab3f1a testClass = TransactionControllerTest, testInstance = [null], testMethod = [null], testException = [null], mergedContextConfiguration = [WebMergedContextConfiguration@437da279 testClass = TransactionControllerTest, locations = '{}', classes = '{class com.example.accounting.AccountingApplication}', contextInitializerClasses = '[]', activeProfiles = '{}', propertySourceLocations = '{}', propertySourceProperties = '{org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTestContextBootstrapper=true}', contextCustomizers = set[[ImportsContextCustomizer@23c30a20 key = [org.springframework.boot.autoconfigure.cache.CacheAutoConfiguration, org.springframework.boot.autoconfigure.context.MessageSourceAutoConfiguration, org.springframework.boot.autoconfigure.data.web.SpringDataWebAutoConfiguration, org.springframework.boot.autoconfigure.freemarker.FreeMarkerAutoConfiguration, org.springframework.boot.autoconfigure.groovy.template.GroovyTemplateAutoConfiguration, org.springframework.boot.autoconfigure.gson.GsonAutoConfiguration, org.springframework.boot.autoconfigure.hateoas.HypermediaAutoConfiguration, org.springframework.boot.autoconfigure.http.HttpMessageConvertersAutoConfiguration, org.springframework.boot.autoconfigure.jackson.JacksonAutoConfiguration, org.springframework.boot.autoconfigure.jsonb.JsonbAutoConfiguration, org.springframework.boot.autoconfigure.mustache.MustacheAutoConfiguration, org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration, org.springframework.boot.autoconfigure.thymeleaf.ThymeleafAutoConfiguration, org.springframework.boot.autoconfigure.validation.ValidationAutoConfiguration, org.springframework.boot.autoconfigure.web.servlet.error.ErrorMvcAutoConfiguration, org.springframework.boot.autoconfigure.web.servlet.HttpEncodingAutoConfiguration, org.springframework.boot.autoconfigure.web.servlet.WebMvcAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcWebClientAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcWebDriverAutoConfiguration, org.springframework.boot.autoconfigure.security.oauth2.client.servlet.OAuth2ClientAutoConfiguration, org.springframework.boot.autoconfigure.security.oauth2.resource.servlet.OAuth2ResourceServerAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.SecurityFilterAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcSecurityConfiguration, org.springframework.boot.test.autoconfigure.web.reactive.WebTestClientAutoConfiguration]], org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@7eac9008, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@74e52ef6, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@80dbd3ff, org.springframework.boot.test.autoconfigure.OverrideAutoConfigurationContextCustomizerFactory$DisableAutoConfigurationContextCustomizer@b2c9a9c, org.springframework.boot.test.autoconfigure.actuate.metrics.MetricsExportContextCustomizerFactory$DisableMetricExportContextCustomizer@247bddad, org.springframework.boot.test.autoconfigure.filter.TypeExcludeFiltersContextCustomizer@a85c3c98, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@1ffa129f, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizerFactory$Customizer@5c90e579, org.springframework.boot.test.context.SpringBootTestArgs@1, org.springframework.boot.test.context.SpringBootTestWebEnvironment@0], resourceBasePath = 'src/main/webapp', contextLoader = 'org.springframework.boot.test.context.SpringBootContextLoader', parent = [null]], attributes = map[[empty]]], class annotated with @DirtiesContext [false] with mode [null].
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v2.7.14)
+
+2026-03-22 19:06:53 [main] INFO  c.e.a.c.TransactionControllerTest - Starting TransactionControllerTest using Java 1.8.0_191 on TK with PID 27440 (started by tk in E:\deepseekApi\tikaitest01)
+2026-03-22 19:06:53 [main] INFO  c.e.a.c.TransactionControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-03-22 19:06:55 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-03-22 19:06:55 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-03-22 19:06:55 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-03-22 19:06:55 [main] INFO  c.e.a.c.TransactionControllerTest - Started TransactionControllerTest in 2.926 seconds (JVM running for 4.752)
+2026-03-22 19:06:55 [main] WARN  c.e.a.common.GlobalExceptionHandler - 参数校验失败: 金额不能为空
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /transaction
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"76"]
+             Body = {"id":null,"amount":null,"type":"EXPENSE","category":"餐饮","remark":null}
+    Session Attrs = {}
+
+Handler:
+             Type = com.example.accounting.controller.TransactionController
+           Method = com.example.accounting.controller.TransactionController#addTransaction(TransactionDTO, HttpServletRequest)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = org.springframework.web.bind.MethodArgumentNotValidException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Content-Type:"application/json"]
+     Content type = application/json
+             Body = {"code":400,"msg":"参数错误: 金额不能为空","data":null,"timestamp":1774177615873}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+]]></system-out>
+  </testcase>
+  <testcase name="deleteTransaction_NoPermission" classname="com.example.accounting.controller.TransactionControllerTest" time="0.078">
+    <failure message="Status expected:&lt;403&gt; but was:&lt;200&gt;" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<403> but was:<200>
+	at com.example.accounting.controller.TransactionControllerTest.deleteTransaction_NoPermission(TransactionControllerTest.java:178)
+]]></failure>
+    <system-out><![CDATA[2026-03-22 19:06:55 [main] WARN  c.e.a.common.GlobalExceptionHandler - 业务异常: 无权操作此记录
+
+MockHttpServletRequest:
+      HTTP Method = DELETE
+      Request URI = /transaction/999
+       Parameters = {}
+          Headers = []
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = com.example.accounting.controller.TransactionController
+           Method = com.example.accounting.controller.TransactionController#deleteTransaction(Long, HttpServletRequest)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = com.example.accounting.common.BusinessException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Content-Type:"application/json"]
+     Content type = application/json
+             Body = {"code":403,"msg":"无权操作此记录","data":null,"timestamp":1774177615985}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+]]></system-out>
+  </testcase>
+  <testcase name="addTransaction_Success" classname="com.example.accounting.controller.TransactionControllerTest" time="0.088"/>
+  <testcase name="updateTransaction_RecordNotFound" classname="com.example.accounting.controller.TransactionControllerTest" time="0.055">
+    <failure message="Status expected:&lt;404&gt; but was:&lt;200&gt;" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<404> but was:<200>
+	at com.example.accounting.controller.TransactionControllerTest.updateTransaction_RecordNotFound(TransactionControllerTest.java:152)
+]]></failure>
+    <system-out><![CDATA[2026-03-22 19:06:56 [main] WARN  c.e.a.common.GlobalExceptionHandler - 业务异常: 记录不存在
+
+MockHttpServletRequest:
+      HTTP Method = PUT
+      Request URI = /transaction/999
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"82"]
+             Body = {"id":null,"amount":100.00,"type":"EXPENSE","category":"餐饮","remark":"午餐"}
+    Session Attrs = {}
+
+Handler:
+             Type = com.example.accounting.controller.TransactionController
+           Method = com.example.accounting.controller.TransactionController#updateTransaction(Long, TransactionDTO, HttpServletRequest)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = com.example.accounting.common.BusinessException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Content-Type:"application/json"]
+     Content type = application/json
+             Body = {"code":404,"msg":"记录不存在","data":null,"timestamp":1774177616122}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+]]></system-out>
+  </testcase>
+  <testcase name="getCategories_ByType" classname="com.example.accounting.controller.TransactionControllerTest" time="0"/>
+  <testcase name="deleteTransaction_Success" classname="com.example.accounting.controller.TransactionControllerTest" time="0"/>
+  <testcase name="queryTransactions_Success" classname="com.example.accounting.controller.TransactionControllerTest" time="0.03"/>
+  <testcase name="updateTransaction_Success" classname="com.example.accounting.controller.TransactionControllerTest" time="0.008"/>
+  <testcase name="addTransaction_UserNotLoggedIn" classname="com.example.accounting.controller.TransactionControllerTest" time="0.052">
+    <failure message="Status expected:&lt;400&gt; but was:&lt;200&gt;" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<400> but was:<200>
+	at com.example.accounting.controller.TransactionControllerTest.addTransaction_UserNotLoggedIn(TransactionControllerTest.java:265)
+]]></failure>
+    <system-out><![CDATA[2026-03-22 19:06:56 [main] WARN  c.e.a.common.GlobalExceptionHandler - 业务异常: 用户未登录
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /transaction
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"82"]
+             Body = {"id":null,"amount":100.00,"type":"EXPENSE","category":"餐饮","remark":"午餐"}
+    Session Attrs = {}
+
+Handler:
+             Type = com.example.accounting.controller.TransactionController
+           Method = com.example.accounting.controller.TransactionController#addTransaction(TransactionDTO, HttpServletRequest)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = com.example.accounting.common.BusinessException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Content-Type:"application/json"]
+     Content type = application/json
+             Body = {"code":401,"msg":"用户未登录","data":null,"timestamp":1774177616218}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+]]></system-out>
+  </testcase>
+  <testcase name="getTransaction_Success" classname="com.example.accounting.controller.TransactionControllerTest" time="0"/>
+</testsuite>
