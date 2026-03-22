@@ -1,0 +1,20 @@
+-------------------------------------------------------------------------------
+Test set: com.example.accounting.controller.TransactionControllerTest
+-------------------------------------------------------------------------------
+Tests run: 10, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 4.208 s <<< FAILURE! - in com.example.accounting.controller.TransactionControllerTest
+addTransaction_ValidationFail_AmountNull  Time elapsed: 0.418 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<400> but was:<200>
+	at com.example.accounting.controller.TransactionControllerTest.addTransaction_ValidationFail_AmountNull(TransactionControllerTest.java:101)
+
+deleteTransaction_NoPermission  Time elapsed: 0.078 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<403> but was:<200>
+	at com.example.accounting.controller.TransactionControllerTest.deleteTransaction_NoPermission(TransactionControllerTest.java:178)
+
+updateTransaction_RecordNotFound  Time elapsed: 0.055 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<404> but was:<200>
+	at com.example.accounting.controller.TransactionControllerTest.updateTransaction_RecordNotFound(TransactionControllerTest.java:152)
+
+addTransaction_UserNotLoggedIn  Time elapsed: 0.052 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<400> but was:<200>
+	at com.example.accounting.controller.TransactionControllerTest.addTransaction_UserNotLoggedIn(TransactionControllerTest.java:265)
+
