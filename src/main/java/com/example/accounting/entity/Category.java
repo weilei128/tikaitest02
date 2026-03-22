@@ -46,6 +46,6 @@ public enum Category {
         return Arrays.stream(values())
                 .filter(c -> c.type == type)
                 .map(Category::getName)
-                .toList();
+                .collect(java.util.stream.Collectors.toList());
     }
 }
